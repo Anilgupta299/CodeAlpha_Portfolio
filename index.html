@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Website</title>
+    <link rel="icon" type="image/jpeg" href="./img/anil2.png.jpg" style="border-radius: 50%;" />
+
+    <style>
+        ul li:hover {
+            color: rgb(178, 84, 186);
+            transform: scale(1.1);
+            text-shadow: 0 0 10px rgb(180, 110, 244);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        li a {
+            color: aliceblue;
+        }
+
+        .btn {
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background-color: rgb(102, 102, 146);
+            color: white;
+            border: 1px solid wheat;
+            margin-right: 10px;
+
+        }
+
+        .btn:hover {
+            background-color: white;
+            color: rgb(102, 102, 146);
+        }
+
+        .experience {
+            width: 160px;
+            text-align: center;
+            padding: 15px;
+            background-color: rgb(49, 23, 72);
+            border-radius: 12px;
+            transition: all 0.3s;
+            box-shadow: 0 0 12px rgb(153, 32, 32);
+        }
+
+        .img {
+            width: 55px;
+            border-radius: 50%;
+        }
+
+        .title {
+            font-weight: bold;
+            margin-top: 10px;
+        }
+
+        .decs {
+            font-size: 14px;
+            margin-top: 5px;
+        }
+
+        section2>div:hover {
+
+            background-color: rgba(88, 82, 40, 0.103);
+            color: rgb(102, 102, 146);
+        }
+
+        .img:hover {
+            color: rgb(178, 84, 186);
+            transform: scale(1.1);
+            text-shadow: 0 0 15px rgb(154, 201, 157);
+            cursor: pointer;
+            transition: 0.3s;
+        }
+    </style>
+    </style>
+</head>
+
+<body style="background-color: rgb(3, 3, 25); color: #fff;">
+    <nav
+        style="display:flex; justify-content:space-between; align-items:center; background-color:#220c2d; padding:5px;">
+        <div style="color:white; font-size:24px;margin-left: 200px; font-weight:bold;">Anil Kumar Gupta</div>
+        <div>
+            <ul
+                style="list-style:none; display:flex; gap:20px; background-color:#220c2d;padding:10px 25px; border-radius:10px; color:white; font-size:18px; margin:0;">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="#">Contact Me</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section1 style="display: flex; justify-content: space-between; align-items: center; padding: 20px;">
+
+        <div style="flex: 1; font-size: 30px; color: #fff; line-height: 1.5; margin-left: 15%;">
+            <div>
+                Hi, my name is
+                <span style="color: rgb(102, 102, 146); font-weight: bold;">Anil Gupta</span>
+            </div>
+            <div>and I am a passionate </div>
+            <span id="typed-text" style="color: rgb(102, 102, 146); font-weight: bold;"></span>
+            <div style="margin-top: 20px;">
+                <button class="btn" style="margin-right:10px; "><a href="./img/AnilGupta.pdf"
+                        download="Anil_Gupta_CV.pdf" style="  text-decoration: none;">Download CV</a> </button>
+                <button class="btn" style="background-color: rgb(78, 78, 78);"><a href="#"
+                        style="text-decoration: none;">Visit Git & GitHub</a></button>
+            </div>
+        </div>
+
+        <div style="flex: 1; display: flex; justify-content: flex-end;">
+            <img src="./img/anil2.png.jpg" alt="Portfolio Image"
+                style="width: 250px; height: 250px; border-radius: 100%; margin-right: 20%;">
+        </div>
+    </section1>
+    <div style="padding: 40px; background-color: #0a0a23; color: white;">
+        <h1 style="text-align: center; margin-bottom: 30px;">About Me</h1>
+
+        <div style="display: flex; justify-content: space-around; align-items: center; flex-wrap: wrap; gap: 30px;">
+            <div>
+                <img src="./img/anil2.png.jpg" alt="Profile Image"
+                    style="width: 350px; border-radius: 15px; box-shadow: 0 0 10px rgba(255,255,255,0.3);" />
+            </div>
+            <div style="max-width: 400px; line-height: 1.6;">
+                <p>
+                    I am a passionate full-stack developer skilled in creating responsive web applications.
+                    With a strong foundation in both frontend and backend technologies, I strive to build
+                    seamless and efficient user experiences.
+                </p>
+
+                <!-- Skill Bars -->
+                <div style="margin-top: 20px;">
+                    <div style="margin-bottom: 15px;">
+                        <strong>HTML & CSS</strong>
+                        <div style="background-color: gray; border-radius: 5px; height: 10px;">
+                            <div style="width: 95%; background-color: rgb(20,20,19); border-radius: 5px; height: 10px;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <strong>JavaScript</strong>
+                        <div style="background-color: gray; border-radius: 5px; height: 10px;">
+                            <div
+                                style="width: 85%; background-color: rgb(75, 75, 14); border-radius: 5px; height: 10px;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <strong>React</strong>
+                        <div style="background-color: gray; border-radius: 5px; height: 10px;">
+                            <div
+                                style="width: 80%; background-color: rgb(70, 70, 59); border-radius: 5px; height: 10px;">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div style="margin-bottom: 15px;">
+                        <strong>Node.js</strong>
+                        <div style="background-color: gray; border-radius: 5px; height: 10px;">
+                            <div
+                                style="width: 75%; background-color: rgb(249, 249, 9); border-radius: 5px; height: 10px;">
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div style="display: flex; justify-content: space-between; ">
+                        <div style=" line-height: 1.1">
+                            <h2 style="color: greenyellow;font-weight: bold;">Fresher</h2>
+                            <span>Years </span>
+                            <p>Experience</p>
+                        </div>
+                        <div style=" line-height: 1.1">
+                            <h2 style="color: rgb(115, 116, 113);font-weight: bold; ">10+</h2>
+                            <span>Projects </span>
+                            <p>Completed</p>
+                        </div>
+                        <div style=" line-height: 1.1">
+                            <h2 style="color: rgb(43, 66, 9);font-weight: bold;">0</h2>
+                            <span>Happy </span>
+                            <p>Clients</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <hr style="width: 90%;" />
+    <div style="line-height:8px; margin-left: 5%;">
+        <h5 style="color: gray;">What I have done so far...</h5>
+        <h5 style="color: gray;">I specialize in building modern and responsive web applications.</h5>
+        <h1 style="color: rgb(228, 209, 209); text-shadow: 2px 2px 8px rgb(247, 141, 141);">
+            Work Experience
+        </h1>
+    </div>
+    <section2
+        style="display: flex; flex-wrap: wrap; gap: 25px; padding: 30px 80px; justify-content: center; background-color: #0a0a23; color: #fff;">
+
+        <div class="experience">
+            <img class="img" src="./img/html.png" alt="Profile Image" />
+            <div class="title">HTML Developer
+                <div style="background-color: gray; border-radius: 5px;">
+                    <div style="width: 65%; background-color: green; border-radius: 5px;">65%</div>
+                </div>
+            </div>
+            <div class="decs">Lorem ipsum dolor sit amet, consectetur
+                adipisicing elit.
+            </div>
+        </div>
+
+        <div class="experience">
+            <img class="img" src="./img/css.png" alt="Profile Image" />
+            <div class="title">CSS Designer <div style="background-color: gray; border-radius: 5px;">
+                    <div style="width: 75%; background-color: rgb(70, 101, 104); border-radius: 5px;">75%</div>
+                </div>
+            </div>
+            <div class="decs">Lorem ipsum dolor sit amet, consectetur
+                adipisicing elit.
+            </div>
+        </div>
+
+        <div class="experience">
+            <img class="img" src="./img/js.png" alt="Profile Image" style="width: 40%; height: 40%;" />
+            <div class="title">JavaScript Designer <div style="background-color: gray; border-radius: 5px;">
+                    <div style="width: 85%; background-color: yellowgreen ;border-radius: 5px;">85%</div>
+                </div>
+            </div>
+            <div class="decs">Lorem ipsum dolor sit amet, consectetur
+                adipisicing elit.
+            </div>
+        </div>
+
+        <div class="experience">
+            <img class="img" src="./img/react.png" alt="Profile Image" />
+            <div class="title">React Developer <div style="background-color: gray; border-radius: 5px;">
+                    <div style="width: 90%; background-color: rgb(43, 40, 4) ;border-radius: 5px;">90%</div>
+                </div>
+            </div>
+            <div class="decs">Lorem ipsum dolor sit amet, consectetur
+                adipisicing elit.
+            </div>
+        </div>
+
+        <div class="experience">
+            <img class="img" src="./img/fullstack.png" alt="Profile Image" style="width: 45%; height: 45%;" />
+            <div class="title">Full stack Developer <div style="background-color: gray; border-radius: 5px;">
+                    <div style="width: 95%; background-color: rgb(20, 20, 19) ;border-radius: 5px;">95%</div>
+                </div>
+            </div>
+            <div class="decs">Combining front-end and back-end expertise for end-to-end solutions.
+            </div>
+        </div>
+
+    </section2>
+
+
+    <footer style="text-align:center; color:white; background-color:#0a0a23; padding:10px 0;">
+        &copy; 2025 Anil's Portfolio. All rights reserved.
+        <p style="color: gray;">Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos, quae placeat! Incidunt
+            recusandae quae obcaecati repellendus placeat, voluptas magni expedita quisquam enim, sequi tenetur
+            perspiciatis modi repellat officia. Eum, neque!</p>
+            <p>Contact Me:- </p>
+            <p>+91-6283515326 </p>
+    </footer>
+
+
+
+
+
+    <script src="https://unpkg.com/typed.js@2.0.16/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed("#typed-text", {
+            strings: ["Web Developer...", "Designer.", "Coder.", "Learner."],
+            typeSpeed: 80,
+            backSpeed: 50,
+            loop: true
+        });
+    </script>
+</body>
+
+</html>
