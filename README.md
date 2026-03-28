@@ -1,2 +1,2 @@
 # CodeAlpha_Portfolio
-It's my personal portfolio
+It's my personal portfolio.
